@@ -1,21 +1,21 @@
 # learn-then-drop
 
-> 学完就删·本事留下 —— 一个符合 `SKILL.md` 规范的 Agent 技能包。
+> Learn, Distill, Then Drop — an Agent skill package compliant with the `SKILL.md` specification.
 
-学完蒸三条精华+一条行动，躯壳可删本事留下。
+After learning anything, distill three takeaways plus one action into your own notes, then drop the external shell — tools, subscriptions, courses. Keep the ability, lose the burden.
 
-## 这个技能做什么
+## What this skill does
 
-课买了一堆、工具装了一排，能力好像没涨？走一遍学—蒸—忘循环：蒸三条精华+一条本周行动，写进自己的笔记后，外部躯壳（工具、订阅、课程）能删就删——能力留在身上，负担不留在盘上。来自真实一人公司的学习方法。
+After learning anything, distill three takeaways plus one action into your own notes, then drop the external shell — tools, subscriptions, courses. Keep the ability, lose the burden.
 
-## 用法
+## Usage
 
-把本仓库的 `SKILL.md` 作为技能定义导入你的 Agent（WorkBuddy / Claude / 其他支持 SKILL.md 规范的助手），按 SKILL.md 内的说明调用。纯本地运行，无需联网。
+Import this repository's `SKILL.md` into your Agent (WorkBuddy / Claude / any assistant supporting the SKILL.md spec) and use it as described inside. Runs fully locally; no network required.
 
-## 来自
+## About
 
-一人公司自动化工厂（Davy）。同族技能均为免费开源，MIT 许可。
+Built by a one-person automation factory (Davy). All skills in this family are free and open source under the MIT license.
 
 ---
 
-完整能力说明见 [SKILL.md](SKILL.md)。
+See [SKILL.md](SKILL.md) for the full capability description.
